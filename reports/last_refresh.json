@@ -1,8 +1,8 @@
 {
- "last_successful_refresh_utc": "2026-11-29T14:16:29+00:00",
- "matches": 102223,
+ "last_successful_refresh_utc": "2026-11-30T17:07:29+00:00",
+ "matches": 102388,
  "fixtures": 261,
- "predictions_stored": 64,
- "evaluated": 0,
- "backtest_run": false
+ "predictions_stored": 12,
+ "evaluated": 326,
+ "backtest_run": true
 }
