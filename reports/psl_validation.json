@@ -792,14 +792,14 @@
    "url": "https://en.wikipedia.org/w/index.php?title=2026\u201327_South_African_Premiership&oldid=1388828258",
    "revid": 1388828258,
    "revision_timestamp": "2026-11-30T08:49:12Z",
-   "fetched_at": "2026-11-30T16:56:06+00:00",
+   "fetched_at": "2026-12-01T23:53:41+00:00",
    "update_field": "29 November 2026"
   }
  },
  "cross_check_openfootball_2024_25": {
   "ok": true,
   "source": "https://raw.githubusercontent.com/openfootball/world/master/africa/south-africa/2024-25_za1.txt",
-  "fetched_at": "2026-11-30T16:56:06+00:00",
+  "fetched_at": "2026-12-01T23:53:41+00:00",
   "openfootball_results": 189,
   "matched": 189,
   "unmatched_in_wikipedia": [],
