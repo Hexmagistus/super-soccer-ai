@@ -13,21 +13,21 @@
 | continentalcup1 qualifiers = 
 | continentalcup2 = [[2027–28 CAF Confederation Cup|Confederation Cup]]
 | continentalcup2 qualifiers = 
-| matches = 75
-| total goals = 176
+| matches = 85
+| total goals = 197
 | league topscorer = [[AmaZulu F.C.|Thandolwenkosi Ngwenya]]<br>(9 goals)
 | biggest home win = [[Milford F.C. (South Africa)|Milford]] 5-1 [[Richards Bay F.C.|Richards Bay]]
-| biggest away win = [[Kruger United F.C.|Kruger United]] 0-4 [[Orlando Pirates F.C.|Orlando Pirates]]
-| highest scoring = [[Mamelodi Sundowns F.C.|M. Sundowns]] 5-2 [[AmaZulu F.C.|AmaZulu]]
+| biggest away win = [[Kruger United F.C.|Kruger]] 0-4 [[Orlando Pirates F.C.|Pirates]]<br>[[Kruger United F.C.|Kruger]] 1-5 [[Mamelodi Sundowns F.C.|Sundowns]]
+| highest scoring = [[Mamelodi Sundowns F.C.|Sundowns]] 5-2 [[AmaZulu F.C.|AmaZulu]]
 | longest wins = [[Orlando Pirates F.C.|Orlando Pirates]]<br>(8 wins)
-| longest unbeaten = [[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]<br>[[Orlando Pirates F.C.|Orlando Pirates]]<br>(10 matches)
+| longest unbeaten = [[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]<br>(12 matches)
 | longest winless = [[Richards Bay F.C.|Richards Bay]]<br>(9 matches)
 | highest attendance = 
 | lowest attendance = 
 | average attendance = 
 | prevseason = [[2025–26 South African Premiership|2025–26]]
 | nextseason = [[2027–28 South African Premiership|''2027–28'']]
-| updated = 24 November 2026
+| updated = 05 December 2026
 }}
 
 The '''2026–27 South African Premiership''' is the 31st consecutive season of the [[South African Premiership]]. It is known as the '''Betway Premiership''' for sponsorship reasons, and is also commonly referred to as the [[Premier Soccer League|PSL]] after the governing body.<ref>{{Cite web |last=Ngidi |first=Njabulo |title=Betway bets on PSL with R900 million sponsorship: 'We don't chase away anybody,' says Khoza |url=https://www.news24.com/sport/soccer/psl/betway-bets-on-psl-with-r900-million-sponsorship-we-dont-chase-away-anybody-says-khoza-20240724 |access-date=2024-08-09 |website=Sport |language=en-US}}</ref>
@@ -434,23 +434,23 @@ From Wikipedia, the free encyclopedia
 ==League table==
 <onlyinclude>{{#invoke:Sports table|main|style=WDL|source=[http://www.psl.co.za/matchcentre?type=log Premier Soccer League]
 <!--Update team positions here-->
-|team_order = MSU, OPR, AMA, MIL, SEK, KZC, CHP, STL, DCI, KRU, GDA, PLK, TSG, SIW, RBA, MGA
+|team_order = MSU, OPR, AMA, MIL, KZC, SEK, CHP, STL, GDA, DCI, KRU, MGA, PLK, TSG, SIW, RBA
 
 <!--Update team results here and the (if needed) position above. Don't forget to update the date (update perimeter)-->
-|update = 29 November 2026
-|win_AMA=7 |draw_AMA=1 |loss_AMA=1 |gf_AMA=13|ga_AMA=8<!-- AmaZulu FC --> 
-|win_MIL=5 |draw_MIL=3 |loss_MIL=2 |gf_MIL=11|ga_MIL=7<!-- Milford -->
-|win_GDA=1 |draw_GDA=5 |loss_GDA=4 |gf_GDA=3|ga_GDA=7<!-- Lamontville Golden Arrows --> 
-|win_CHP=3 |draw_CHP=5 |loss_CHP=2 |gf_CHP=7|ga_CHP=7<!-- Chippa United -->
-|win_KZC=3 |draw_KZC=5 |loss_KZC=2 |gf_KZC=14|ga_KZC=11<!-- Kaizer Chiefs -->
-|win_KRU=3 |draw_KRU=1 |loss_KRU=5 |gf_KRU=7|ga_KRU=13<!-- Kruger United -->
-|win_MSU=9 |draw_MSU=2 |loss_MSU=0 |gf_MSU=32|ga_MSU=10<!-- Mamelodi Sundowns -->
-|win_MGA=1 |draw_MGA=2 |loss_MGA=7 |gf_MGA=9|ga_MGA=18<!-- Marumo Gallants -->
+|update = 05 December 2026
+|win_AMA=7 |draw_AMA=2 |loss_AMA=1 |gf_AMA=14|ga_AMA=9<!-- AmaZulu FC --> 
+|win_MIL=5 |draw_MIL=3 |loss_MIL=3 |gf_MIL=12|ga_MIL=9<!-- Milford -->
+|win_GDA=2 |draw_GDA=5 |loss_GDA=4 |gf_GDA=6|ga_GDA=7<!-- Lamontville Golden Arrows --> 
+|win_CHP=3 |draw_CHP=5 |loss_CHP=3 |gf_CHP=7|ga_CHP=8<!-- Chippa United -->
+|win_KZC=4 |draw_KZC=5 |loss_KZC=2 |gf_KZC=16|ga_KZC=12<!-- Kaizer Chiefs -->
+|win_KRU=3 |draw_KRU=1 |loss_KRU=7 |gf_KRU=8|ga_KRU=21<!-- Kruger United -->
+|win_MSU=10 |draw_MSU=2 |loss_MSU=0 |gf_MSU=35|ga_MSU=10<!-- Mamelodi Sundowns -->
+|win_MGA=2 |draw_MGA=2 |loss_MGA=7 |gf_MGA=10|ga_MGA=18<!-- Marumo Gallants -->
 |win_OPR=9 |draw_OPR=1 |loss_OPR=0 |gf_OPR=23|ga_OPR=2<!-- Orlando Pirates -->
-|win_PLK=1 |draw_PLK=5 |loss_PLK=4 |gf_PLK=9|ga_PLK=14<!-- Polokwane City -->
+|win_PLK=1 |draw_PLK=5 |loss_PLK=5 |gf_PLK=9|ga_PLK=17<!-- Polokwane City -->
 |win_RBA=1 |draw_RBA=3 |loss_RBA=6 |gf_RBA=12|ga_RBA=23<!-- Richards Bay -->
 |win_DCI=2 |draw_DCI=4 |loss_DCI=4 |gf_DCI=9|ga_DCI=12<!-- Durban City -->
-|win_SEK=4 |draw_SEK=3 |loss_SEK=3 |gf_SEK=9|ga_SEK=9<!-- Sekhukhune United -->
+|win_SEK=4 |draw_SEK=4 |loss_SEK=3 |gf_SEK=10|ga_SEK=10<!-- Sekhukhune United -->
 |win_STL=3 |draw_STL=4 |loss_STL=3 |gf_STL=10|ga_STL=10<!-- Stellenbosch -->
 |win_SIW=1 |draw_SIW=4 |loss_SIW=5 |gf_SIW=9|ga_SIW=16<!-- Siwelele -->
 |win_TSG=1 |draw_TSG=4 |loss_TSG=5 |gf_TSG=7|ga_TSG=13<!-- TS Galaxy -->
@@ -487,11 +487,11 @@ From Wikipedia, the free encyclopedia
 |col_POT=red2|text_POT=Qualification for [[2025–26 National First Division#Play-offs|Playoffs]]|col_REL=red1|text_REL=Relegation to [[National First Division]]|note_header_res=}}
 
 ==Results==
-{{Updated|29 November 2026}}
+{{Updated|05 December 2026}}
 {{#invoke:sports results
 |main
 |source=[https://www.flashscore.com/football/south-africa/premier-league/ Flashscore]
-|update= 29 November 2026
+|update= 05 December 2026
 |matches_style=FBR
 |team1=AMA
 |team2=CHP
@@ -598,7 +598,7 @@ From Wikipedia, the free encyclopedia
 |match_GDA_MIL=0-1
 |match_GDA_MSU=1-2
 |match_GDA_MGA=
-|match_GDA_KRU=
+|match_GDA_KRU=3-0
 |match_GDA_OPR=
 |match_GDA_PLK=
 |match_GDA_RBA=
@@ -610,7 +610,7 @@ From Wikipedia, the free encyclopedia
 |match_MIL_AMA=
 |match_MIL_CHP=
 |match_MIL_DCI=1-1
-|match_MIL_KZC=
+|match_MIL_KZC=1-2
 |match_MIL_GDA=
 |match_MIL_MSU=
 |match_MIL_MGA=
@@ -632,7 +632,7 @@ From Wikipedia, the free encyclopedia
 |match_MSU_MGA=2-0
 |match_MSU_KRU=
 |match_MSU_OPR=
-|match_MSU_PLK=
+|match_MSU_PLK=3-0
 |match_MSU_RBA=
 |match_MSU_SEK=
 |match_MSU_SIW=3-0
@@ -640,7 +640,7 @@ From Wikipedia, the free encyclopedia
 |match_MSU_TSG=
 
 |match_MGA_AMA=
-|match_MGA_CHP=
+|match_MGA_CHP=1-0
 |match_MGA_DCI=
 |match_MGA_KZC=
 |match_MGA_GDA=
@@ -649,7 +649,7 @@ From Wikipedia, the free encyclopedia
 |match_MGA_KRU=0-0
 |match_MGA_OPR=0-2
 |match_MGA_PLK=2-2
-|match_MGA_RBA=
+|match_MGA_RBA=0-1
 |match_MGA_SEK=
 |match_MGA_SIW=3-2
 |match_MGA_STL=
@@ -661,7 +661,7 @@ From Wikipedia, the free encyclopedia
 |match_KRU_KZC=1-3
 |match_KRU_GDA=
 |match_KRU_MIL=
-|match_KRU_MSU=
+|match_KRU_MSU=1-5
 |match_KRU_MGA=
 |match_KRU_OPR=0-4
 |match_KRU_PLK=
@@ -719,7 +719,7 @@ From Wikipedia, the free encyclopedia
 |match_RBA_STL=
 |match_RBA_TSG=
 
-|match_SEK_AMA=
+|match_SEK_AMA=1-1
 |match_SEK_CHP=
 |match_SEK_DCI=1-0
 |match_SEK_KZC=
@@ -731,7 +731,7 @@ From Wikipedia, the free encyclopedia
 |match_SEK_OPR=
 |match_SEK_PLK=2-0
 |match_SEK_RBA=
-|match_SEK_SIW=
+|match_SEK_SIW=0-0
 |match_SEK_STL=
 |match_SEK_TSG=0-0
 
@@ -765,7 +765,7 @@ From Wikipedia, the free encyclopedia
 |match_STL_RBA=
 |match_STL_SEK=1-1
 |match_STL_SIW=
-|match_STL_TSG=
+|match_STL_TSG=1-0
 
 |match_TSG_AMA=
 |match_TSG_CHP=0-1
@@ -788,7 +788,7 @@ From Wikipedia, the free encyclopedia
 Source:GOAL<ref>{{cite web|title=Premier Soccer League Top Players - Goals, Assists, Tackles, Clean Sheets and more|url=https://www.goal.com/en-za/premier-soccer-league/top-players/yv73ms6v1995b5wny16jcfi3|website=Goal}}</ref>
 ===Goals===
 
-{{Updated|25 November 2026}}
+{{Updated|05 December 2026}}
 {| class="wikitable sortable" style="text-align:center"
 |-
 !Rank
@@ -801,43 +801,47 @@ Source:GOAL<ref>{{cite web|title=Premier Soccer League Top Players - Goals, Assi
 |align="left"|[[AmaZulu F.C.|AmaZulu]]
 |9
 |-
-|rowspan=2|2
-|align="left"|{{flagicon|RSA}}[[Tshepang Moremi]]
-|align="left"|[[Orlando Pirates F.C.|Orlando Pirates]]
-|rowspan=2|5
+|2
+|align="left"|{{flagicon|RSA}} [[Iqraam Rayners]]
+|align="left"|[[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]
+|7
 |-
+|3
 |align="left"|{{flagicon|RSA}} [[Nqaba Xulu]]
 |align="left"|[[Richards Bay F.C.|Richards Bay]]
+|6
 |-
-|rowspan=4|4
+|4
+|align="left"|{{flagicon|RSA}}[[Tshepang Moremi]]
+|align="left"|[[Orlando Pirates F.C.|Orlando Pirates]]
+|5
+|-
+|rowspan=5|5
 |align="left"|{{flagicon|RSA}} [[Victor Letsoalo]]
 |align="left"|[[TS Galaxy F.C.|TS Galaxy]]
-|rowspan=4|4
+|rowspan=5|4
+|-
+|align="left"|{{flagicon|RSA}} [[Tashreeq Matthews]]
+|align="left"|[[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]
+|-
+|align="left"|{{flagicon|RSA}} [[Khetukuthula Ndlovu]]
+|align="left"|[[Kruger United F.C.|Kruger United]]
 |-
 |align="left"|{{flagicon|RSA}}[[Boitumelo Radiopane]]
 |align="left"|[[Orlando Pirates F.C.|Orlando Pirates]]
 |-
-|align="left"|{{flagicon|RSA}} [[Iqraam Rayners]]
-|align="left"|[[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]
-|-
 |align="left"|{{flagicon|RSA}} [[Mvelo Zikakayo]]
 |align="left"|[[Milford F.C. (South Africa)|Milford]]
 |-
-|rowspan=3|7
+|10
 |align="left"|{{flagicon|RSA}} [[Wandile Duba]]
 |align="left"|[[Kaizer Chiefs F.C.|Kaizer Chiefs]]
-|rowspan=3|3
-|-
-|align="left"|{{flagicon|COL}} [[Brayan Leon]]
-|align="left"|[[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]
-|-
-|align="left"|{{flagicon|RSA}} [[Tashreeq Matthews]]
-|align="left"|[[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]
+|3
 |}
 
 ===Assists===
 
-{{Updated|25 November 2026}}
+{{Updated|05 December 2026}}
 {| class="wikitable sortable" style="text-align:center"
 |-
 !Rank
@@ -845,46 +849,46 @@ Source:GOAL<ref>{{cite web|title=Premier Soccer League Top Players - Goals, Assi
 !Club
 !Assists
 |-
-|rowspan=3|1
+|rowspan=4|1
 |align="left"|{{flagicon|RSA}} [[Tashreeq Matthews]]
 |align="left"|[[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]
-|rowspan=3|4
+|rowspan=4|4
 |-
 |align="left"|{{flagicon|RSA}}[[Thapelo Mokobodi]]
 |align="left"|[[Orlando Pirates F.C.|Orlando Pirates]]
 |-
+|align="left"|{{flagicon|RSA}} [[Moses Mthembu]]
+|align="left"|[[Richards Bay F.C.|Richards Bay]]
+|-
 |align="left"|{{flagicon|RSA}} [[Nkosikhona Radebe]]
 |align="left"|[[AmaZulu F.C.|AmaZulu]]
 |-
-|rowspan=3|4
+|rowspan=4|5
+|align="left"|{{flagicon|CHI}} [[Marcelo Allende]]
+|align="left"|[[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]
+|rowspan=4|3
+|-
 |align="left"|{{flagicon|RSA}}[[Oswin Appollis]]
 |align="left"|[[Orlando Pirates F.C.|Orlando Pirates]]
-|rowspan=3|3
-|-
-|align="left"|{{flagicon|RSA}} [[Moses Mthembu]]
-|align="left"|[[Richards Bay F.C.|Richards Bay]]
 |-
 |align="left"|{{flagicon|RSA}} [[Tebogo Potsane]]
 |align="left"|[[Siwelele F.C.|Siwelele]]
 |-
-|rowspan=4|7
+|align="left"|{{flagicon|RSA}}[[Ronaldo Van Neel]]
+|align="left"|[[Lamontville Golden Arrows F.C.|Golden Arrows]]
+|-
+|rowspan=2|9
 |align="left"|{{flagicon|RSA}} [[Menzi Chili]]
 |align="left"|[[Milford F.C. (South Africa)|Milford]]
-|rowspan=4|2
+|rowspan=2|2
 |-
 |align="left"|{{flagicon|RSA}} [[Raoul Daniels]]
 |align="left"|[[Stellenbosch F.C.|Stellenbosch]]
-|-
-|align="left"|{{flagicon|ESW}} [[Justice Figuareido]]
-|align="left"|[[Chippa United F.C.|Chippa United]]
-|-
-|align="left"|{{flagicon|RSA}} [[Tshepo Kakora]]
-|align="left"|[[TS Galaxy F.C.|TS Galaxy]]
 |}
 
 ===Red Cards===
 
-{{Updated|25 November 2026}}
+{{Updated|05 December 2026}}
 {| class="wikitable sortable" style="text-align:center"
 |-
 !Rank
@@ -924,7 +928,7 @@ Source:GOAL<ref>{{cite web|title=Premier Soccer League Top Players - Goals, Assi
 
 ===Yellow Cards===
 
-{{Updated|25 November 2026}}
+{{Updated|05 December 2026}}
 {| class="wikitable sortable" style="text-align:center"
 |-
 !Rank
@@ -932,24 +936,32 @@ Source:GOAL<ref>{{cite web|title=Premier Soccer League Top Players - Goals, Assi
 !Club
 !{{Yellow card}}
 |-
-|rowspan=3|1
+|1
 |align="left"|{{flagicon|RSA}} [[Cebolenkosi Mthethwa]]
 |align="left"|[[Milford F.C. (South Africa)|Milford]]
-|rowspan=3|4
+|5
 |-
+|rowspan=2|2
 |align="left"|{{flagicon|RSA}} [[Ebrahim Seedat]]
 |align="left"|[[Kruger United F.C.|Kruger United]]
+|rowspan=2|4
 |-
 |align="left"|{{flagicon|RSA}} [[Luthando Vena]]
 |align="left"|[[Stellenbosch F.C.|Stellenbosch]]
 |-
 |rowspan=7|4
+|align="left"|{{flagicon|CHI}} [[Marcelo Allende]]
+|align="left"|[[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]
+|rowspan=7|3
+|-
 |align="left"|{{flagicon|ANG}} [[Inácio Miguel]]
 |align="left"|[[Kaizer Chiefs F.C.|Kaizer Chiefs]]
-|rowspan=7|3
 |-
 |align="left"|{{flagicon|RSA}} [[Thato Letshedi]]
 |align="left"|[[Siwelele F.C.|Siwelele]]
+|-
+|align="left"|{{flagicon|RSA}} [[Ntsako Makhubela]]
+|align="left"|[[Kruger United F.C.|Kruger United]]
 |-
 |align="left"|{{flagicon|RSA}} [[Surprise Manthosi]]
 |align="left"|[[Polokwane City F.C.|Polokwane City]]
@@ -959,12 +971,6 @@ Source:GOAL<ref>{{cite web|title=Premier Soccer League Top Players - Goals, Assi
 |-
 |align="left"|{{flagicon|RSA}} [[Banele Mnguni]]
 |align="left"|[[Polokwane City F.C.|Polokwane City]]
-|-
-|align="left"|{{flagicon|RSA}} [[Lehlohonolo Mojela]]
-|align="left"|[[Sekhukhune United F.C.|Sekhukhune United]]
-|-
-|align="left"|{{flagicon|RSA}} [[Thabo Moloisane]]
-|align="left"|[[Kaizer Chiefs F.C.|Kaizer Chiefs]]
 |}
 
 ==See also==
