@@ -434,10 +434,10 @@ From Wikipedia, the free encyclopedia
 ==League table==
 <onlyinclude>{{#invoke:Sports table|main|style=WDL|source=[http://www.psl.co.za/matchcentre?type=log Premier Soccer League]
 <!--Update team positions here-->
-|team_order = MSU, OPR, AMA, MIL, KZC, SEK, CHP, STL, GDA, DCI, KRU, MGA, PLK, TSG, SIW, RBA
+|team_order = MSU, OPR, AMA, MIL, KZC, SEK, CHP, STL, GDA, DCI, KRU, TSG, MGA, PLK, SIW, RBA
 
 <!--Update team results here and the (if needed) position above. Don't forget to update the date (update perimeter)-->
-|update = 05 December 2026
+|update = 06 December 2026
 |win_AMA=7 |draw_AMA=2 |loss_AMA=1 |gf_AMA=14|ga_AMA=9<!-- AmaZulu FC --> 
 |win_MIL=5 |draw_MIL=3 |loss_MIL=3 |gf_MIL=12|ga_MIL=9<!-- Milford -->
 |win_GDA=2 |draw_GDA=5 |loss_GDA=4 |gf_GDA=6|ga_GDA=7<!-- Lamontville Golden Arrows --> 
@@ -448,12 +448,12 @@ From Wikipedia, the free encyclopedia
 |win_MGA=2 |draw_MGA=2 |loss_MGA=7 |gf_MGA=10|ga_MGA=18<!-- Marumo Gallants -->
 |win_OPR=9 |draw_OPR=1 |loss_OPR=0 |gf_OPR=23|ga_OPR=2<!-- Orlando Pirates -->
 |win_PLK=1 |draw_PLK=5 |loss_PLK=5 |gf_PLK=9|ga_PLK=17<!-- Polokwane City -->
-|win_RBA=1 |draw_RBA=3 |loss_RBA=6 |gf_RBA=12|ga_RBA=23<!-- Richards Bay -->
+|win_RBA=1 |draw_RBA=4 |loss_RBA=6 |gf_RBA=13|ga_RBA=24<!-- Richards Bay -->
 |win_DCI=2 |draw_DCI=4 |loss_DCI=4 |gf_DCI=9|ga_DCI=12<!-- Durban City -->
 |win_SEK=4 |draw_SEK=4 |loss_SEK=3 |gf_SEK=10|ga_SEK=10<!-- Sekhukhune United -->
 |win_STL=3 |draw_STL=4 |loss_STL=3 |gf_STL=10|ga_STL=10<!-- Stellenbosch -->
 |win_SIW=1 |draw_SIW=4 |loss_SIW=5 |gf_SIW=9|ga_SIW=16<!-- Siwelele -->
-|win_TSG=1 |draw_TSG=4 |loss_TSG=5 |gf_TSG=7|ga_TSG=13<!-- TS Galaxy -->
+|win_TSG=1 |draw_TSG=5 |loss_TSG=5 |gf_TSG=8|ga_TSG=14<!-- TS Galaxy -->
 <!--Status-->
 
 <!--Point Adjustment-->
@@ -487,11 +487,11 @@ From Wikipedia, the free encyclopedia
 |col_POT=red2|text_POT=Qualification for [[2025–26 National First Division#Play-offs|Playoffs]]|col_REL=red1|text_REL=Relegation to [[National First Division]]|note_header_res=}}
 
 ==Results==
-{{Updated|05 December 2026}}
+{{Updated|06 December 2026}}
 {{#invoke:sports results
 |main
 |source=[https://www.flashscore.com/football/south-africa/premier-league/ Flashscore]
-|update= 05 December 2026
+|update= 06 December 2026
 |matches_style=FBR
 |team1=AMA
 |team2=CHP
@@ -778,7 +778,7 @@ From Wikipedia, the free encyclopedia
 |match_TSG_KRU=0-1
 |match_TSG_OPR=
 |match_TSG_PLK=
-|match_TSG_RBA=
+|match_TSG_RBA=1-1
 |match_TSG_SEK=
 |match_TSG_SIW=
 |match_TSG_STL=
