@@ -13,8 +13,8 @@
 | continentalcup1 qualifiers = 
 | continentalcup2 = [[2027–28 CAF Confederation Cup|Confederation Cup]]
 | continentalcup2 qualifiers = 
-| matches = 87
-| total goals = 201
+| matches = 88
+| total goals = 202
 | league topscorer = [[AmaZulu F.C.|Thandolwenkosi Ngwenya]]<br>(9 goals)
 | biggest home win = [[Milford F.C. (South Africa)|Milford]] 5-1 [[Richards Bay F.C.|Richards Bay]]
 | biggest away win = [[Kruger United F.C.|Kruger]] 0-4 [[Orlando Pirates F.C.|Pirates]]<br>[[Kruger United F.C.|Kruger]] 1-5 [[Mamelodi Sundowns F.C.|Sundowns]]
@@ -27,7 +27,7 @@
 | average attendance = 
 | prevseason = [[2025–26 South African Premiership|2025–26]]
 | nextseason = [[2027–28 South African Premiership|''2027–28'']]
-| updated = 08 December 2026
+| updated = 10 December 2026
 }}
 
 The '''2026–27 South African Premiership''' is the 31st consecutive season of the [[South African Premiership]]. It is known as the '''Betway Premiership''' for sponsorship reasons, and is also commonly referred to as the [[Premier Soccer League|PSL]] after the governing body.<ref>{{Cite web |last=Ngidi |first=Njabulo |title=Betway bets on PSL with R900 million sponsorship: 'We don't chase away anybody,' says Khoza |url=https://www.news24.com/sport/soccer/psl/betway-bets-on-psl-with-r900-million-sponsorship-we-dont-chase-away-anybody-says-khoza-20240724 |access-date=2024-08-09 |website=Sport |language=en-US}}</ref>
@@ -437,9 +437,9 @@ From Wikipedia, the free encyclopedia
 |team_order = MSU, OPR, AMA, MIL, KZC, SEK, CHP, STL, GDA, SIW, DCI, KRU, TSG, MGA, PLK, RBA
 
 <!--Update team results here and the (if needed) position above. Don't forget to update the date (update perimeter)-->
-|update = 08 December 2026
-|win_AMA=7 |draw_AMA=2 |loss_AMA=1 |gf_AMA=14|ga_AMA=9<!-- AmaZulu FC --> 
-|win_MIL=5 |draw_MIL=3 |loss_MIL=3 |gf_MIL=12|ga_MIL=9<!-- Milford -->
+|update = 10 December 2026
+|win_AMA=8 |draw_AMA=2 |loss_AMA=1 |gf_AMA=15|ga_AMA=9<!-- AmaZulu FC --> 
+|win_MIL=5 |draw_MIL=3 |loss_MIL=4 |gf_MIL=12|ga_MIL=10<!-- Milford -->
 |win_GDA=2 |draw_GDA=5 |loss_GDA=4 |gf_GDA=6|ga_GDA=7<!-- Lamontville Golden Arrows --> 
 |win_CHP=3 |draw_CHP=5 |loss_CHP=3 |gf_CHP=7|ga_CHP=8<!-- Chippa United -->
 |win_KZC=4 |draw_KZC=5 |loss_KZC=2 |gf_KZC=16|ga_KZC=12<!-- Kaizer Chiefs -->
@@ -487,11 +487,11 @@ From Wikipedia, the free encyclopedia
 |col_POT=red2|text_POT=Qualification for [[2025–26 National First Division#Play-offs|Playoffs]]|col_REL=red1|text_REL=Relegation to [[National First Division]]|note_header_res=}}
 
 ==Results==
-{{Updated|09 December 2026}}
+{{Updated|10 December 2026}}
 {{#invoke:sports results
 |main
 |source=[https://www.flashscore.com/football/south-africa/premier-league/ Flashscore]
-|update= 08 December 2026
+|update= 10 December 2026
 |matches_style=FBR
 |team1=AMA
 |team2=CHP
@@ -531,7 +531,7 @@ From Wikipedia, the free encyclopedia
 |match_AMA_DCI=
 |match_AMA_KZC=
 |match_AMA_GDA=1-0
-|match_AMA_MIL=
+|match_AMA_MIL=1-0
 |match_AMA_MSU=
 |match_AMA_MGA=1-0
 |match_AMA_KRU=

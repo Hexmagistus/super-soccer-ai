@@ -649,7 +649,7 @@
     "TS Galaxy"
    ],
    "n_teams": 16,
-   "played": 87,
+   "played": 88,
    "excluded": 0,
    "excluded_cells": [],
    "issues": [],
@@ -660,19 +660,19 @@
     "mismatches": []
    },
    "data_status": "verified",
-   "goals_per_match": 2.31,
-   "home_win_rate": 0.402,
-   "url": "https://en.wikipedia.org/w/index.php?title=2026\u201327_South_African_Premiership&oldid=1390335908",
-   "revid": 1390335908,
-   "revision_timestamp": "2026-12-08T22:32:25Z",
-   "fetched_at": "2026-12-09T19:00:29+00:00",
-   "update_field": "08 December 2026"
+   "goals_per_match": 2.295,
+   "home_win_rate": 0.409,
+   "url": "https://en.wikipedia.org/w/index.php?title=2026\u201327_South_African_Premiership&oldid=1390629763",
+   "revid": 1390629763,
+   "revision_timestamp": "2026-12-10T07:33:23Z",
+   "fetched_at": "2026-12-10T20:54:56+00:00",
+   "update_field": "10 December 2026"
   }
  },
  "cross_check_openfootball_2024_25": {
   "ok": true,
   "source": "https://raw.githubusercontent.com/openfootball/world/master/africa/south-africa/2024-25_za1.txt",
-  "fetched_at": "2026-12-09T19:00:29+00:00",
+  "fetched_at": "2026-12-10T20:54:56+00:00",
   "openfootball_results": 189,
   "matched": 189,
   "unmatched_in_wikipedia": [],
