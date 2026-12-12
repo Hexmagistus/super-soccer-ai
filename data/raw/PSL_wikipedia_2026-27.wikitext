@@ -37,7 +37,7 @@ The '''2026–27 South African Premiership''' is the 31st consecutive season of 
 ==Team squads==
 NB: Note that these are official squads for these teams, therefore you should not delete.
 
-{{Updated|24 November 2026}}
+{{Updated|10 December 2026}}
 ===AmaZulu===
 {{Fs start}}
 {{Fs player|no=1 |pos=GK |nat=RSA |name=[[Olwethu Mzimela]]}}
@@ -128,11 +128,12 @@ NB: Note that these are official squads for these teams, therefore you should no
 {{Fs player|no=4 |pos=MF |nat=RSA |name=[[Teboho Mokoena (footballer, born 1997)|Teboho Mokoena]]}}
 {{Fs player|no=5 |pos=DF |nat=ZIM |name=[[Divine Lunga]]}}
 {{Fs player|no=6 |pos=DF |nat=RSA |name=[[Aubrey Modiba]]}}
+{{Fs player|no=7 |pos=FW |nat=RSA |name=[[Percy Tau]]}}
 {{Fs player|no=9 |pos=FW |nat=BRA |name=[[Arthur Sales (footballer, born 2002)|Arthur Sales]]}}
 {{Fs player|no=10 |pos=MF |nat=POR |name=[[Nuno Santos (footballer, born 1999)|Nuno Santos]]}}
 {{Fs player|no=11 |pos=MF |nat=CHI |name=[[Marcelo Allende]]}}
-{{Fs player|no=12 |pos=FW |nat=COL |name=[[Brayan León]]}}
 {{Fs mid}}
+{{Fs player|no=12 |pos=FW |nat=COL |name=[[Brayan León]]}}
 {{Fs player|no=13 |pos=FW |nat=RSA |name=[[Iqraam Rayners]]}}
 {{Fs player|no=14 |pos=FW |nat=RSA |name=[[Monnapule Saleng]]}}
 {{Fs player|no=15 |pos=MF |nat=RSA |name=[[Bathusi Aubaas]]}}
@@ -142,8 +143,8 @@ NB: Note that these are official squads for these teams, therefore you should no
 {{Fs player|no=20 |pos=DF |nat=RSA |name=[[Grant Kekana]]}}
 {{Fs player|no=21 |pos=MF |nat=RSA |name=[[Sphelele Mkhulise]]}}
 {{Fs player|no=22 |pos=DF |nat=RSA |name=[[Thabang Matuludi]]}}
-{{Fs player|no=23 |pos=DF |nat=RSA |name=[[Fawaaz Basadien]]}}
 {{Fs mid}}
+{{Fs player|no=23 |pos=DF |nat=RSA |name=[[Fawaaz Basadien]]}}
 {{Fs player|no=24 |pos=DF |nat=RSA |name=[[Keanu Cupido]]}}
 {{Fs player|no=25 |pos=DF |nat=RSA |name=[[Khuliso Mudau]]}}
 {{Fs player|no=26 |pos=GK |nat=RSA |name=[[Reyaad Pieterse]]}}
@@ -153,8 +154,8 @@ NB: Note that these are official squads for these teams, therefore you should no
 {{Fs player|no=30 |pos=GK |nat=RSA |name=[[Ronwen Williams]] |other= [[captain (association football)|captain]]}}
 {{Fs player|no=31 |pos=GK |nat=RSA |name=[[Ricardo Goss]]}}
 {{Fs player|no=33 |pos=FW |nat=RSA |name=[[Cassius Mailula]]}}
-{{Fs player|no=34 |pos=MF |nat=RSA |name=[[Tsiki Ntsabeleng]] |other= on loan from [[FC Dallas|Dallas]]}}
 {{Fs mid}}
+{{Fs player|no=34 |pos=MF |nat=RSA |name=[[Tsiki Ntsabeleng]] |other= on loan from [[FC Dallas|Dallas]]}}
 {{Fs player|no=35 |pos=FW |nat=RSA |name=[[Lebo Mothiba]]}}
 {{Fs player|no=37 |pos=DF |nat=RSA |name=[[Kegan Johannes]]}}
 {{Fs player|no=38 |pos=FW |nat=RSA |name=[[Siyanda Ndlovu]]}}
@@ -167,6 +168,7 @@ NB: Note that these are official squads for these teams, therefore you should no
 {{Fs player|no= |pos=MF |nat=ARG |name=[[Matías Esquivel]]}}
 {{Fs player|no= |pos=FW |nat=RSA |name=[[Siyabonga Mabena]]}}
 {{Fs end}}
+
 ===Marumo Gallants===
 ===Milford===
 ===Orlando Pirates===
