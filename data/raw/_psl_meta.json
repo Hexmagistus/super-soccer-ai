@@ -60,13 +60,13 @@
   "complete": true
  },
  "PSL_wikipedia_2026-27.wikitext": {
-  "url": "https://en.wikipedia.org/w/index.php?title=2026\u201327_South_African_Premiership&oldid=1391171792",
+  "url": "https://en.wikipedia.org/w/index.php?title=2026\u201327_South_African_Premiership&oldid=1391309703",
   "api": "https://en.wikipedia.org/w/api.php",
   "title": "2026\u201327 South African Premiership",
-  "revid": 1391171792,
-  "revision_timestamp": "2026-12-12T20:07:35Z",
-  "fetched_at": "2026-12-12T20:45:29+00:00",
-  "sha1": "891a26bf98316a2b2fb9d35a63a382257eab23d1",
+  "revid": 1391309703,
+  "revision_timestamp": "2026-12-13T14:55:02Z",
+  "fetched_at": "2026-12-13T19:57:59+00:00",
+  "sha1": "067ccd10ccda5b442c246fc26cf0b150c9dcd677",
   "license": "CC BY-SA 4.0 (Wikipedia contributors)",
   "update_field": "10 December 2026",
   "complete": false

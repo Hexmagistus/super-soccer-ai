@@ -6,27 +6,27 @@
 | dates = 01 August 2026 - 22 May 2027<ref>{{Cite web |last=Munyai |first=Ofhani |date=June 21, 2026 |title=2026/27 PSL season kick-off dates revealed |url=https://farpost.co.za/2026/06/21/2026-27-psl-season-kick-off-dates-revealed/ |access-date=2026-06-22 |website=FARPost |language=en-ZA}}</ref>
 | season = 2026–27
 | image = 
-| competition = [[South African Premiership|Betway Premiership]]
-| winners = 
+| name = [[South African Premiership|Betway Premiership]]
+| champions = 
 | relegated = 
-| continentalcup1 = [[2027–28 CAF Champions League|Champions League]]
-| continentalcup1 qualifiers = 
-| continentalcup2 = [[2027–28 CAF Confederation Cup|Confederation Cup]]
-| continentalcup2 qualifiers = 
+| continental_cup1 = [[2027–28 CAF Champions League|Champions League]]
+| continental_cup1_qualifiers = 
+| continental_cup2 = [[2027–28 CAF Confederation Cup|Confederation Cup]]
+| continental_cup2_qualifiers = 
 | matches = 88
-| total goals = 202
-| league topscorer = [[AmaZulu F.C.|Thandolwenkosi Ngwenya]]<br>(9 goals)
-| biggest home win = [[Milford F.C. (South Africa)|Milford]] 5-1 [[Richards Bay F.C.|Richards Bay]]
-| biggest away win = [[Kruger United F.C.|Kruger]] 0-4 [[Orlando Pirates F.C.|Pirates]]<br>[[Kruger United F.C.|Kruger]] 1-5 [[Mamelodi Sundowns F.C.|Sundowns]]
-| highest scoring = [[Mamelodi Sundowns F.C.|Sundowns]] 5-2 [[AmaZulu F.C.|AmaZulu]]
-| longest wins = [[Orlando Pirates F.C.|Orlando Pirates]]<br>(8 wins)
-| longest unbeaten = [[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]<br>(12 matches)
-| longest winless = [[Polokwane City F.C.|Polokwane City]]<br>(10 matches)
-| highest attendance = 
-| lowest attendance = 
-| average attendance = 
-| prevseason = [[2025–26 South African Premiership|2025–26]]
-| nextseason = [[2027–28 South African Premiership|''2027–28'']]
+| goals = 202
+| top_goalscorer = [[AmaZulu F.C.|Thandolwenkosi Ngwenya]]<br>(9 goals)
+| biggest_home_win = [[Milford F.C. (South Africa)|Milford]] 5-1 [[Richards Bay F.C.|Richards Bay]]
+| biggest_away_win = [[Kruger United F.C.|Kruger]] 0-4 [[Orlando Pirates F.C.|Pirates]]<br>[[Kruger United F.C.|Kruger]] 1-5 [[Mamelodi Sundowns F.C.|Sundowns]]
+| highest_scoring = [[Mamelodi Sundowns F.C.|Sundowns]] 5-2 [[AmaZulu F.C.|AmaZulu]]
+| longest_winning_run = [[Orlando Pirates F.C.|Orlando Pirates]]<br>(8 wins)
+| longest_unbeaten_run = [[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]<br>(12 matches)
+| longest_winless_run = [[Polokwane City F.C.|Polokwane City]]<br>(10 matches)
+| highest_attendance = 
+| lowest_attendance = 
+| average_attendance = 
+| prev_season = [[2025–26 South African Premiership|2025–26]]
+| next_season = [[2027–28 South African Premiership|''2027–28'']]
 | updated = 10 December 2026
 }}
 
