@@ -3,7 +3,7 @@
 {{Use dmy dates|date=August 2026}}
 {{Use South African English|date=August 2026}}
 {{Infobox football league season
-| dates = 01 August 2026 - 22 May 2027<ref>{{Cite web |last=Munyai |first=Ofhani |date=June 21, 2026 |title=2026/27 PSL season kick-off dates revealed |url=https://farpost.co.za/2026/06/21/2026-27-psl-season-kick-off-dates-revealed/ |access-date=2026-06-22 |website=FARPost |language=en-ZA}}</ref>
+| dates = 1 August 2026 – 22 May 2027<ref>{{Cite web |last=Munyai |first=Ofhani |date=June 21, 2026 |title=2026/27 PSL season kick-off dates revealed |url=https://farpost.co.za/2026/06/21/2026-27-psl-season-kick-off-dates-revealed/ |access-date=2026-06-22 |website=FARPost |language=en-ZA}}</ref>
 | season = 2026–27
 | image = 
 | name = [[South African Premiership|Betway Premiership]]
@@ -16,9 +16,9 @@
 | matches = 88
 | goals = 202
 | top_goalscorer = [[AmaZulu F.C.|Thandolwenkosi Ngwenya]]<br>(9 goals)
-| biggest_home_win = [[Milford F.C. (South Africa)|Milford]] 5-1 [[Richards Bay F.C.|Richards Bay]]
-| biggest_away_win = [[Kruger United F.C.|Kruger]] 0-4 [[Orlando Pirates F.C.|Pirates]]<br>[[Kruger United F.C.|Kruger]] 1-5 [[Mamelodi Sundowns F.C.|Sundowns]]
-| highest_scoring = [[Mamelodi Sundowns F.C.|Sundowns]] 5-2 [[AmaZulu F.C.|AmaZulu]]
+| biggest_home_win = [[Milford F.C. (South Africa)|Milford]] 5–1 [[Richards Bay F.C.|Richards Bay]]
+| biggest_away_win = [[Kruger United F.C.|Kruger]] 0–4 [[Orlando Pirates F.C.|Pirates]]<br>[[Kruger United F.C.|Kruger]] 1–5 [[Mamelodi Sundowns F.C.|Sundowns]]
+| highest_scoring = [[Mamelodi Sundowns F.C.|Sundowns]] 5–2 [[AmaZulu F.C.|AmaZulu]]
 | longest_winning_run = [[Orlando Pirates F.C.|Orlando Pirates]]<br>(8 wins)
 | longest_unbeaten_run = [[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]<br>(12 matches)
 | longest_winless_run = [[Polokwane City F.C.|Polokwane City]]<br>(10 matches)
