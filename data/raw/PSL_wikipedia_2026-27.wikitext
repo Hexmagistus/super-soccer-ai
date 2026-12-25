@@ -436,34 +436,37 @@ From Wikipedia, the free encyclopedia
 ==League table==
 <onlyinclude>{{#invoke:Sports table|main|style=WDL|source=[http://www.psl.co.za/matchcentre?type=log Premier Soccer League]
 <!--Update team positions here-->
-|team_order = MSU, OPR, AMA, MIL, KZC, SEK, CHP, STL, GDA, SIW, DCI, KRU, TSG, MGA, PLK, RBA
-
+|team_order = MSU, AMA, OPR, MIL, KZC, GDA, SEK, STL, CHP, MGA, SIW, RBA, KRU, DCI, TSG, PLK
 <!--Update team results here and the (if needed) position above. Don't forget to update the date (update perimeter)-->
-|update = 10 December 2026
-|win_AMA=8 |draw_AMA=2 |loss_AMA=1 |gf_AMA=15|ga_AMA=9<!-- AmaZulu FC --> 
-|win_MIL=5 |draw_MIL=3 |loss_MIL=4 |gf_MIL=12|ga_MIL=10<!-- Milford -->
-|win_GDA=2 |draw_GDA=5 |loss_GDA=4 |gf_GDA=6|ga_GDA=7<!-- Lamontville Golden Arrows --> 
-|win_CHP=3 |draw_CHP=5 |loss_CHP=3 |gf_CHP=7|ga_CHP=8<!-- Chippa United -->
-|win_KZC=4 |draw_KZC=5 |loss_KZC=2 |gf_KZC=16|ga_KZC=12<!-- Kaizer Chiefs -->
-|win_KRU=3 |draw_KRU=1 |loss_KRU=7 |gf_KRU=8|ga_KRU=21<!-- Kruger United -->
+|update = 20 December 2026
+
+|win_AMA=10 |draw_AMA=2 |loss_AMA=1 |gf_AMA=17|ga_AMA=9<!-- AmaZulu FC -->
+|win_MIL=6 |draw_MIL=4 |loss_MIL=4 |gf_MIL=13|ga_MIL=10<!-- Milford -->
+|win_GDA=4 |draw_GDA=5 |loss_GDA=4 |gf_GDA=9|ga_GDA=7<!-- Lamontville Golden Arrows -->
+|win_CHP=3 |draw_CHP=5 |loss_CHP=4 |gf_CHP=7|ga_CHP=9<!-- Chippa United -->
+|win_KZC=4 |draw_KZC=7 |loss_KZC=2 |gf_KZC=17|ga_KZC=13<!-- Kaizer Chiefs -->
+|win_KRU=3 |draw_KRU=2 |loss_KRU=8 |gf_KRU=9|ga_KRU=23<!-- Kruger United -->
 |win_MSU=10 |draw_MSU=2 |loss_MSU=0 |gf_MSU=35|ga_MSU=10<!-- Mamelodi Sundowns -->
-|win_MGA=2 |draw_MGA=2 |loss_MGA=7 |gf_MGA=10|ga_MGA=18<!-- Marumo Gallants -->
-|win_OPR=9 |draw_OPR=1 |loss_OPR=0 |gf_OPR=23|ga_OPR=2<!-- Orlando Pirates -->
-|win_PLK=1 |draw_PLK=5 |loss_PLK=5 |gf_PLK=9|ga_PLK=17<!-- Polokwane City -->
-|win_RBA=1 |draw_RBA=4 |loss_RBA=6 |gf_RBA=13|ga_RBA=24<!-- Richards Bay -->
-|win_DCI=2 |draw_DCI=4 |loss_DCI=5 |gf_DCI=9|ga_DCI=14<!-- Durban City -->
-|win_SEK=4 |draw_SEK=4 |loss_SEK=3 |gf_SEK=10|ga_SEK=10<!-- Sekhukhune United -->
-|win_STL=3 |draw_STL=4 |loss_STL=3 |gf_STL=10|ga_STL=10<!-- Stellenbosch -->
-|win_SIW=2 |draw_SIW=4 |loss_SIW=5 |gf_SIW=11|ga_SIW=16<!-- Siwelele -->
-|win_TSG=1 |draw_TSG=5 |loss_TSG=5 |gf_TSG=8|ga_TSG=14<!-- TS Galaxy -->
+|win_MGA=3 |draw_MGA=3 |loss_MGA=7 |gf_MGA=12|ga_MGA=18<!-- Marumo Gallants -->
+|win_OPR=9 |draw_OPR=2 |loss_OPR=0 |gf_OPR=23|ga_OPR=2<!-- Orlando Pirates -->
+|win_PLK=1 |draw_PLK=5 |loss_PLK=6 |gf_PLK=9|ga_PLK=18<!-- Polokwane City -->
+|win_RBA=2 |draw_RBA=5 |loss_RBA=6 |gf_RBA=15|ga_RBA=24<!-- Richards Bay -->
+|win_DCI=2 |draw_DCI=4 |loss_DCI=6 |gf_DCI=9|ga_DCI=16<!-- Durban City -->
+|win_SEK=4 |draw_SEK=4 |loss_SEK=4 |gf_SEK=10|ga_SEK=12<!-- Sekhukhune United -->
+|win_STL=3 |draw_STL=5 |loss_STL=3 |gf_STL=10|ga_STL=10<!-- Stellenbosch -->
+|win_SIW=2 |draw_SIW=5 |loss_SIW=6 |gf_SIW=12|ga_SIW=19<!-- Siwelele -->
+|win_TSG=1 |draw_TSG=6 |loss_TSG=6 |gf_TSG=9|ga_TSG=16<!-- TS Galaxy -->
+
 <!--Status-->
 
 <!--Point Adjustment-->
 
 <!--Update team qualifications here (defined below)-->
+
 |result1=CCL|result2=CCL|result3=CCC|result15=POT|result16=REL
 
 <!--Team definition (wikilinks in table)-->
+
 |name_AMA=[[AmaZulu F.C.|AmaZulu]]
 |name_MIL=[[Milford F.C. (South Africa)|Milford]]
 |name_CHP=[[Chippa United F.C.|Chippa United]]
@@ -485,8 +488,9 @@ From Wikipedia, the free encyclopedia
 |show_limit=5
 
 <!--Qualification and relegation column definitions-->|res_col_header=QR|col_CCL=green1|text_CCL={{nowrap|Qualification for [[CAF Champions League]]}}
+
 |col_CCC=blue1|text_CCC={{nowrap|Qualification for [[CAF Confederation Cup]]}}
-|col_POT=red2|text_POT=Qualification for [[2025–26 National First Division#Play-offs|Playoffs]]|col_REL=red1|text_REL=Relegation to [[National First Division]]|note_header_res=}}
+|col_POT=red2|text_POT=Qualification for [[2025–26 National First Division#Play-offs|Playoffs]]|col_REL=red1|text_REL=Relegation to [[National First Division]]|note_header_res=}}</onlyinclude>
 
 ==Results==
 {{Updated|10 December 2026}}
